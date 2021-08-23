@@ -1,4 +1,4 @@
-1. Ambient temperature of 70-80F is preferred.
+1. Ambient temperature of **70-80F** is preferred.
 1. Use **400** grid sand paper to remove the rust.
 1. Use **self etching primer** on the bare metal. Apple multiple thin layers as it’s not meant to build. 
 1. Sand with **600/800** grid paper.
