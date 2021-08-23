@@ -1,9 +1,12 @@
 1. Ambient temperature of **70-80F** is preferred.
-1. Use **400** grid sand paper to remove the rust.
-1. Use **self etching primer** on the bare metal. Apple multiple thin layers as it’s not meant to build. 
+1. Metal Prepping:
+    1. Use **400** grid sand paper to remove the rust.
+1. Primer:
+    1. Use **self etching primer** on the bare metal. Apple multiple thin layers as it’s not meant to build. 
     1. Sand with **600/800** grid paper.
     1. Use **wax and grease remover** to prepare the primer for the base paint.
-1. Apply **base coat** **lightly** during the **first** run.
+1. Base coat:
+    1. Apply **base coat** **lightly** during the **first** run.
     1. Allow to dry for **10 mins** and wipe with **dry rag**.
     1. Using a distance of **4"-5”**, apply the **second layer** in smaller area patches (**8”-10”**) at **slower speeds** to keep the paint **wetter**. Don’t worry about booger spots you won't see them once the clear is applied.
     1. If it looks rough, sand it with **800** grid sand paper to start over.
