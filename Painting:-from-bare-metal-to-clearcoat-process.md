@@ -49,9 +49,9 @@
     1. Finish it with the 3,000 to prepare for buffing. 
     1. Compound it and polish it using whatever kit you got.
 1. Alternative Methods to the above:
-        1. mix Epoxy, rest epoxy, prime with epoxy, rest overnight, Filler Prime, Base.
-        1. prep metal with ospho (for use under oil based primers or paints; Test trial samples before using Epoxy or other paint systems)
-        1. Self-etching primer, epoxy primer, DTM sealer/primer.
-        1. Epoxy, primer, paint?
-        1. metal cleaner/neutralizer, Epoxy, filler, epoxy, high build, base, clear.
-        1. metal cleaner/neutralizer, self-etching, Epoxy, spot filler, filler primer, base, clear.
+    1. mix Epoxy, rest epoxy, prime with epoxy, rest overnight, Filler Prime, Base.
+    1. prep metal with ospho (for use under oil based primers or paints; Test trial samples before using Epoxy or other paint systems)
+    1. Self-etching primer, epoxy primer, DTM sealer/primer.
+    1. Epoxy, primer, paint?
+    1. metal cleaner/neutralizer, Epoxy, filler, epoxy, high build, base, clear.
+    1. metal cleaner/neutralizer, self-etching, Epoxy, spot filler, filler primer, base, clear.
